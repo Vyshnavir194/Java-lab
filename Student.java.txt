@@ -1,0 +1,14 @@
+class Student {
+
+    // Attributes
+    String name;
+    int age;
+    String course;
+
+    // Method
+    void displayStudent() {
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Course: " + course);
+    }
+}

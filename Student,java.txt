@@ -1,0 +1,29 @@
+public class Student {
+
+    int marks;
+
+    Student(int marks) {
+        this.marks = marks;
+    }
+
+    static void updateMarks(Student s) {
+        s.marks = 95;
+    }
+
+    void display() {
+        System.out.println("Marks: " + marks);
+    }
+
+    public static void main(String[] args) {
+
+        Student s = new Student(80);
+
+        System.out.println("Before Update:");
+        s.display();
+
+        updateMarks(s);
+
+        System.out.println("After Update:");
+        s.display();
+    }
+}

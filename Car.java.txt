@@ -1,0 +1,14 @@
+class Car {
+
+    // Attributes
+    String brand;
+    String color;
+    int speed;
+
+    // Method
+    void showCar() {
+        System.out.println("Brand: " + brand);
+        System.out.println("Color: " + color);
+        System.out.println("Speed: " + speed);
+    }
+}

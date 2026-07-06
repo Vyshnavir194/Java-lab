@@ -1,0 +1,30 @@
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Student object
+        Student s1 = new Student();
+        s1.name = "Rahul";
+        s1.age = 20;
+        s1.course = "Computer Science";
+        s1.displayStudent();
+
+        System.out.println();
+
+        // Car object
+        Car c1 = new Car();
+        c1.brand = "Toyota";
+        c1.color = "Red";
+        c1.speed = 180;
+        c1.showCar();
+
+        System.out.println();
+
+        // Book object
+        Book b1 = new Book();
+        b1.title = "Java Basics";
+        b1.author = "James";
+        b1.pages = 300;
+        b1.showBook();
+    }
+}
